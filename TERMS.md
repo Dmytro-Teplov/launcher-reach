@@ -1,6 +1,6 @@
 # Reach Terms of Service
 
-**Last updated:** November 4, 2026
+**Last updated:** November 29, 2026
 
 These terms apply to your use of Reach, an Android home screen app developed by Dmytro Teplov ("we", "us"). By installing or using Reach, you agree to them. If you don't agree, please don't use Reach.
 
@@ -8,9 +8,18 @@ These terms apply to your use of Reach, an Android home screen app developed by 
 
 Reach replaces your phone's home screen. It shows your installed apps, folders, widgets and a pinned apps bar, and lets you search, open and organize your apps.
 
-Reach is free. It has no accounts, ads, subscriptions or in-app purchases, and it doesn't use the internet.
+Reach is free to use. It has no accounts, ads or subscriptions. One optional in-app purchase, Support Reach, unlocks extra looks (see below). Reach itself doesn't go online; the [privacy policy](PRIVACY.md) explains what Google Play's billing library does.
 
 Reach is an early version. Features may change, be added or be removed, and some may not work on every device.
+
+## Support Reach
+
+Support Reach is an optional one-time purchase. It unlocks the supporter looks that Reach's settings mark as "For supporters". Everything else in Reach works without it.
+
+- **Google Play handles it.** The purchase is made, charged and, where it applies, refunded through Google Play. The price is shown in Google Play before you buy. Google Play's terms and refund policies apply to it.
+- **It belongs to your Google account.** Reach unlocks the supporter looks on any device where you use Reach with the same Google account.
+- **Refunds.** If the purchase is refunded or reversed, the supporter looks lock again.
+- **The looks may change.** Like the rest of Reach, the supporter looks may change, be added or be removed over time.
 
 ## Your license
 
@@ -27,7 +36,7 @@ Reach is licensed, not sold. We keep all rights to Reach, including its name, ic
 
 ## Google Play
 
-If you get Reach from Google Play, the Google Play Terms of Service also apply. Google is not responsible for Reach or for supporting it.
+If you get Reach from Google Play, the Google Play Terms of Service also apply, including to the Support Reach purchase. Google is not responsible for Reach or for supporting it.
 
 ## Other apps and widgets
 
@@ -61,7 +70,7 @@ Reach is provided "as is" and "as available", without warranties of any kind, to
 
 ## Limitation of liability
 
-To the fullest extent the law allows, we are not liable for any indirect, incidental, special or consequential damages, or for loss of data, arising from your use of Reach or your inability to use it. Because Reach is free, our total liability to you for any claim about Reach is limited to zero, or the lowest amount the law allows.
+To the fullest extent the law allows, we are not liable for any indirect, incidental, special or consequential damages, or for loss of data, arising from your use of Reach or your inability to use it. Our total liability to you for any claim about Reach is limited to what you paid for Support Reach, if anything, or the lowest amount the law allows.
 
 Nothing in these terms limits rights you have under consumer protection laws that can't be waived.
 

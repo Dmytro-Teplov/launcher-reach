@@ -1,12 +1,12 @@
 # Reach Privacy Policy
 
-**Last updated:** November 13, 2026
+**Last updated:** November 29, 2026
 
 Reach is an Android home screen app. This policy explains how it handles your information.
 
 ## Summary
 
-Reach does not collect, sell or share your personal data. It has no internet access, ads or analytics.
+Reach does not collect, sell or share your personal data. It has no ads or analytics, and Reach itself doesn't go online. The one exception is Google Play's billing library, which Reach includes for the optional Support Reach purchase and which can send diagnostic information to Google (see below).
 
 ## Information on your device
 
@@ -22,11 +22,19 @@ If you allow access, Reach checks on your device which apps have notifications s
 
 You can turn notification dots off at any time in Reach's settings, and remove notification access in your device's settings.
 
+## Support Reach purchase
+
+Support Reach is an optional one-time purchase that unlocks the supporter looks. It is sold and processed by Google Play. Reach never sees your payment details.
+
+To know whether you bought it, Reach asks Google Play through the Play Store app on your phone. It only asks while Reach's settings are open, and while a purchase is still going through. Reach keeps on your device only whether you are a supporter and whether a purchase is still going through.
+
+To make the purchase possible, Reach includes Google Play's billing library. This library can send technical diagnostic information about its own operation to Google. Google's privacy policy applies to it and to your purchase, which Google keeps with your Google account.
+
 ## Backup files
 
-You can save a backup of your Reach setup to a file. Reach only makes one when you tap Back up, and saves it to the folder you pick. Reach has no internet access, so it can't send the file anywhere.
+You can save a backup of your Reach setup to a file. Reach only makes one when you tap Back up, and saves it to the folder you pick. Reach doesn't send the file anywhere.
 
-The file holds your settings, app layout, folders, pinned apps, the apps you last opened from search, and which widgets you placed and where. Apps are listed by their package names. It holds nothing from inside your apps, no notifications and nothing your widgets show.
+The file holds your settings, app layout, folders, pinned apps, the apps you last opened from search, and which widgets you placed and where. Apps are listed by their package names. It holds nothing from inside your apps, no notifications and nothing your widgets show. It doesn't hold your Support Reach purchase: Google Play brings that back on any phone signed in to the same Google account.
 
 The file is yours to keep, move, share or delete. It is not encrypted, so anyone you give it to can read what it holds.
 
@@ -34,11 +42,11 @@ When you restore a backup, Reach reads only the file you pick.
 
 ## Android backup
 
-If Android backup is turned on, Android may back up your Reach settings, pinned apps and app layout to your Google account. Reach has no access to that backup, and Google's privacy policy applies to it. Widgets are not included.
+If Android backup is turned on, Android may back up your Reach settings, pinned apps and app layout to your Google account. Reach has no access to that backup, and Google's privacy policy applies to it. Widgets and your Support Reach purchase are not included.
 
 ## Deleting your data
 
-Uninstalling Reach deletes its data from your device. Backup files you saved are not deleted with it: delete them like any other file. You can manage Android backups in your device or Google account settings.
+Uninstalling Reach deletes its data from your device. Backup files you saved are not deleted with it: delete them like any other file. You can manage Android backups in your device or Google account settings. Your Support Reach purchase stays in your Google Play order history, which Google manages.
 
 ## Children
 

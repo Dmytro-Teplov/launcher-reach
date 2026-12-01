@@ -30,28 +30,32 @@
 
 ## Why I made it
 
-Phones keep getting bigger, and I kept having to use my other hand to reach the top of the screen. The one-handed launchers I tried got around that by dropping icons and widgets. I wanted to keep my widgets, folders and icons and still reach everything with my thumb, so I built Reach.
+I've always loved smaller phones, but they're hard to find now, and I got tired of the thumb gymnastics it takes to reach the top corners of a big one. So I wanted every app in the bottom half of the screen, where I can get to any of them quickly with a tap or a scroll.
 
-The same idea runs through the rest of it. Settings and the widget picker keep their buttons in the lower half too, and long-press menus open under your finger.
+The top half went to widgets. I use them all the time for information at a glance, and I mostly look at them rather than tap them, so they don't need to be within reach.
+
+The same idea runs through the rest of it. You open settings and the widget picker with a long press on any empty space, so you can get to them from wherever your thumb already is, and long-press menus open right under your finger.
 
 A few other things I cared about:
 
-- Blur that works on as many phones as possible. If your phone can't blur, Reach can blur your wallpaper photo itself (Android 12 or later).
-- Essentials mode, which turns off blur and animations so older phones stay quick.
+- Blur that works on as many phones as possible. If your phone can't blur, Reach can blur your custom wallpaper photo itself (Android 12 or later).
+- Essentials mode, which turns off blur and animations so launcher can stay quicker by trading off the look.
 - Foldables and landscape. The inner screen of a foldable shows two widget sheets at once, and turning the phone puts widgets and apps side by side.
-- No ads, analytics or accounts, and no subscription.
+- No ads, analytics or accounts, and no subscription, only a one-time support purchase that unlocks non-essential customization.
+
+I made Reach for myself first, but I think it turned into a good launcher for anyone who likes a pretty UI and one-handed features. That's why I'm putting it on Google Play: so other people can use it too.
 
 ## Join the beta
 
-Google Play makes new apps run a 14-day closed test with at least 12 testers before they can be released. If you have an Android phone running Android 9 or later, you can help:
+Currently Reach is on a 14-day closed test before it can be released. If you have an Android phone running Android 9 or later, you can help to reach ( :) ) public release:
 
-1. Join the testers' group: [groups.google.com/g/reach-closed-test](https://groups.google.com/g/reach-closed-test/)
+1. Join the testers group: [groups.google.com/g/reach-closed-test](https://groups.google.com/g/reach-closed-test/)
 2. Open [play.google.com/apps/testing/com.reachlauncher](https://play.google.com/apps/testing/com.reachlauncher) and tap **Become a tester**.
 3. Install Reach from Google Play and set it as your default home screen.
 
-It helps most if you keep Reach as your home screen for the whole 14 days. If you don't like it, you can switch back to your old launcher in your phone's settings.
+It helps most if you keep Reach as your home screen for the whole 14 days.
 
-I'd like to hear what breaks, what bugs you and what you miss from your old launcher: launcher.reach@gmail.com. If you send feedback, I'll unlock the supporter looks for you for free.
+I'd like to hear what breaks, what bugs you and what you miss from your old launcher: launcher.reach@gmail.com. If you send feedback, I'll reply with a promocode for unlocking the supporter status.
 
 ## Screenshots
 

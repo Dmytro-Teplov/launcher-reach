@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="52" viewBox="0 0 260 52" role="img" aria-label="Become a tester">
+  <rect width="260" height="52" rx="14" fill="#E8835A"/>
+  <path d="M27 16.5v19l16-9.5z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="58" y="31.5" textLength="176" lengthAdjust="spacingAndGlyphs" font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="15" font-weight="bold" fill="#fff">BECOME A TESTER</text>
+</svg>

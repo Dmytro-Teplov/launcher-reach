@@ -51,7 +51,7 @@ Currently Reach is on a 14-day closed test before it can be released. If you hav
 
 1. Join the testers group: [groups.google.com/g/reach-closed-test](https://groups.google.com/g/reach-closed-test/)
 2. Open [play.google.com/apps/testing/com.reachlauncher](https://play.google.com/apps/testing/com.reachlauncher) and tap **Become a tester**.
-3. Install Reach from Google Play and set it as your default home screen.
+3. Install Reach from Google Play and set it as your default home screen [play.google.com/store/apps/details?id=com.reachlauncher](https://play.google.com/store/apps/details?id=com.reachlauncher)
 
 It helps most if you keep Reach as your home screen for the whole 14 days.
 

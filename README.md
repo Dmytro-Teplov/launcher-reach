@@ -21,11 +21,11 @@
      right here. GitHub uploads it and puts its link in, and the video plays right on the page. -->
 
 <p align="center">
-  <img src="assets/Pixel_10_Pro_Fold_Cover_1.08/05-customized.png" alt="Home screen with widgets above and app folders below" width="30%">
+  <img src="assets/Pixel_10_Pro_Fold_Cover_1.10/21-look-glass.png" alt="Home screen in the Glass look, with widgets above and app folders below" width="30%">
   &nbsp;
-  <img src="assets/Pixel_10_Pro_Fold_Cover_1.08/14-dark-customized.png" alt="The same home screen in the dark theme" width="30%">
+  <img src="assets/Pixel_10_Pro_Fold_Cover_1.10/14-dark-customized.png" alt="The same home screen in the dark theme" width="30%">
   &nbsp;
-  <img src="assets/Pixel_10_Pro_Fold_Cover_1.08/11-vertical.png" alt="Vertical app layout with a fast-scroll rail" width="30%">
+  <img src="assets/Pixel_10_Pro_Fold_Cover_1.10/11-vertical.png" alt="Vertical app layout with a fast-scroll rail" width="30%">
 </p>
 
 ## Why I made it
@@ -39,7 +39,8 @@ The same idea runs through the rest of it. You open settings and the widget pick
 A few other things I cared about:
 
 - Blur that works on as many phones as possible. If your phone can't blur, Reach can blur your custom wallpaper photo itself (Android 12 or later).
-- Essentials mode, which turns off blur and animations so launcher can stay quicker by trading off the look.
+- Glass, a look where the app space, the bar and menus bend your wallpaper like real glass (Android 13 or later, over a photo you set as Reach's wallpaper).
+- Essentials mode, which turns off blur and animations so the launcher stays quick, trading off some of the look.
 - Foldables and landscape. The inner screen of a foldable shows two widget sheets at once, and turning the phone puts widgets and apps side by side.
 - No ads, analytics or accounts, and no subscription, only a one-time support purchase that unlocks non-essential customization.
 
@@ -61,32 +62,34 @@ I'd like to hear what breaks, what bugs you and what you miss from your old laun
 
 <table>
   <tr>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.08/08-search.png" alt="App search with results below the search bar" width="200"><br><sub>Search</sub></td>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.08/06-folder-open.png" alt="An open folder" width="200"><br><sub>Folders</sub></td>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.08/07-shortcuts.png" alt="An app's shortcuts menu" width="200"><br><sub>App shortcuts</sub></td>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.08/02-default-essentials.png" alt="Essentials mode, with no blur" width="200"><br><sub>Essentials mode</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/08-search.png" alt="App search with results below the search bar" width="200"><br><sub>Search</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/06-folder-open.png" alt="An open folder" width="200"><br><sub>Folders</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/22-glass-menu.png" alt="An app's shortcuts menu in the Glass look" width="200"><br><sub>App shortcuts</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/02-default-essentials.png" alt="Essentials mode, with no blur" width="200"><br><sub>Essentials mode</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/Pixel_10_Pro_Fold_Inner_1.08/05-customized.png" alt="Reach on a foldable's inner screen, with widgets and apps side by side" width="70%"><br>
+  <img src="assets/Pixel_10_Pro_Fold_Inner_1.10/21-look-glass.png" alt="Reach on a foldable's inner screen in the Glass look, with widgets and apps side by side" width="70%"><br>
   <sub>On a foldable's inner screen</sub>
 </p>
 
 ## Features
 
 - Two app layouts: a paged grid or a scrolling grid
-- Three sheets of widgets above your apps
+- Three sheets of widgets above your apps, with pill-shaped short widgets and widget settings (touch and hold, then Configure)
 - Nested folders that you can resize and color
 - A pinned bar for the apps and folders you use most
 - App search, which shows your recent apps before you type and ignores accents
 - App shortcuts when you long-press an app
-- Notification dots, off by default
+- Notification dots, off by default, and a swipe down on the home screen for the notification panel
+- Three looks: Blur, Tint and Glass
+- A photo of your own as Reach's wallpaper, which shifts a little as you tilt the phone (Android 12 or later; the tilt on Android 13 or later)
 - Light and dark themes, system dynamic colors, and settings for opacity, outlines and folder shape
-- Blur on supported phones running Android 12 or later
 - Essentials mode, with no blur or animations
 - Work profile apps alongside your own
 - Backup and restore of your layout, folders, widgets and settings to a file
+- 13 languages: pick one in Settings, or let Reach follow your phone
 
 Everything above is free. Support Reach is an optional one-time purchase that helps me keep working on it, and it unlocks a few extra looks: a third app layout that lists your apps by name, the gradient, Strong and Accent outlines, outline thickness and circle folders.
 

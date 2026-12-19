@@ -1,6 +1,6 @@
 # Reach Terms of Service
 
-**Last updated:** November 29, 2026
+**Last updated:** December 19, 2026
 
 These terms apply to your use of Reach, an Android home screen app developed by Dmytro Teplov ("we", "us"). By installing or using Reach, you agree to them. If you don't agree, please don't use Reach.
 
@@ -56,13 +56,13 @@ You are responsible for the actions you choose to take.
 
 Reach only does what it needs to work as a home screen. Notification dots are optional and off by default, and Reach only asks for notification access if you turn them on. You can turn them off at any time.
 
-On some phones, Reach uses Android system features that aren't part of Android's public tools to draw blur. These can behave differently between phones and Android versions. If blur causes problems, turn it off or use Essentials mode in Reach's settings.
+On some phones, Reach uses Android system features that aren't part of Android's public tools to draw blur. These can behave differently between phones and Android versions. If blur causes problems, pick the Tint look or use Essentials mode in Reach's settings. The Glass look uses more battery than the others.
 
 ## Your data
 
 Your layout and settings stay on your device. See the [privacy policy](PRIVACY.md) for how Reach handles your information.
 
-If Android backup is on, Android may back up your Reach settings and layout. We don't run that backup and can't restore it for you. We are not responsible for lost layouts, settings or widgets. Widgets are not included in backups.
+If Android backup is on, Android may back up your Reach settings and layout. We don't run that backup and can't restore it for you. Widgets and your wallpaper photo are not included in it. Backup files you save yourself hold your widgets' places but not the photo. We are not responsible for lost layouts, settings, widgets or wallpaper photos.
 
 ## No warranty
 

@@ -9,3 +9,9 @@
 /assets/Pixel_10_Pro_Fold_Inner_1.07/
 /assets/S23_1.02/
 /assets/screenshots/
+/assets/Pixel_10_Pro_Fold_Cover_1.08/
+/assets/Pixel_10_Pro_Fold_Inner_1.08/
+/assets/Store_1.08/
+
+# Every screenshot framed, made to pick the store set from: kept locally
+/assets/Store_*/framed/

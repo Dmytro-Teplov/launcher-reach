@@ -21,11 +21,11 @@
      right here. GitHub uploads it and puts its link in, and the video plays right on the page. -->
 
 <p align="center">
-  <img src="assets/Pixel_10_Pro_Fold_Cover_1.10/21-look-glass.png" alt="Home screen in the Glass look, with widgets above and app folders below" width="30%">
+  <img src="assets/Pixel_10_Pro_Fold_Cover_1.13/21-look-glass.png" alt="Home screen in the Glass look, with widgets above and app folders below" width="30%">
   &nbsp;
-  <img src="assets/Pixel_10_Pro_Fold_Cover_1.10/14-dark-customized.png" alt="The same home screen in the dark theme" width="30%">
+  <img src="assets/Pixel_10_Pro_Fold_Cover_1.13/14-dark-customized.png" alt="The same home screen in the dark theme" width="30%">
   &nbsp;
-  <img src="assets/Pixel_10_Pro_Fold_Cover_1.10/11-vertical.png" alt="Vertical app layout with a fast-scroll rail" width="30%">
+  <img src="assets/Pixel_10_Pro_Fold_Cover_1.13/11-vertical.png" alt="Vertical app layout with a fast-scroll rail" width="30%">
 </p>
 
 ## Why I made it
@@ -62,15 +62,15 @@ I'd like to hear what breaks, what bugs you and what you miss from your old laun
 
 <table>
   <tr>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/08-search.png" alt="App search with results below the search bar" width="200"><br><sub>Search</sub></td>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/06-folder-open.png" alt="An open folder" width="200"><br><sub>Folders</sub></td>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/22-glass-menu.png" alt="An app's shortcuts menu in the Glass look" width="200"><br><sub>App shortcuts</sub></td>
-    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.10/02-default-essentials.png" alt="Essentials mode, with no blur" width="200"><br><sub>Essentials mode</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.13/08-search.png" alt="App search with results below the search bar" width="200"><br><sub>Search</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.13/06-folder-open.png" alt="An open folder" width="200"><br><sub>Folders</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.13/22-glass-menu.png" alt="An app's shortcuts menu in the Glass look" width="200"><br><sub>App shortcuts</sub></td>
+    <td align="center"><img src="assets/Pixel_10_Pro_Fold_Cover_1.13/02-default-essentials.png" alt="Essentials mode, with no blur" width="200"><br><sub>Essentials mode</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/Pixel_10_Pro_Fold_Inner_1.10/21-look-glass.png" alt="Reach on a foldable's inner screen in the Glass look, with widgets and apps side by side" width="70%"><br>
+  <img src="assets/Pixel_10_Pro_Fold_Inner_1.13/21-look-glass.png" alt="Reach on a foldable's inner screen in the Glass look, with widgets and apps side by side" width="70%"><br>
   <sub>On a foldable's inner screen</sub>
 </p>
 

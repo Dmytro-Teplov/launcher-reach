@@ -1,6 +1,6 @@
 # Reach Terms of Service
 
-**Last updated:** December 19, 2026
+**Last updated:** December 26, 2026
 
 These terms apply to your use of Reach, an Android home screen app developed by Dmytro Teplov ("we", "us"). By installing or using Reach, you agree to them. If you don't agree, please don't use Reach.
 
@@ -8,18 +8,18 @@ These terms apply to your use of Reach, an Android home screen app developed by 
 
 Reach replaces your phone's home screen. It shows your installed apps, folders, widgets and a pinned apps bar, and lets you search, open and organize your apps.
 
-Reach is free to use. It has no accounts, ads or subscriptions. One optional in-app purchase, Support Reach, unlocks extra looks (see below). Reach itself doesn't go online; the [privacy policy](PRIVACY.md) explains what Google Play's billing library does.
+Reach is free to use. It has no accounts, ads or subscriptions. One optional in-app purchase, Support Reach, unlocks a few extras (see below). Reach itself doesn't go online; the [privacy policy](PRIVACY.md) explains what Google Play's billing library does.
 
-Reach is an early version. Features may change, be added or be removed, and some may not work on every device.
+Reach is still being developed. Features may change, be added or be removed, and some may not work on every device.
 
 ## Support Reach
 
-Support Reach is an optional one-time purchase. It unlocks the supporter looks that Reach's settings mark as "For supporters". Everything else in Reach works without it.
+Support Reach is an optional one-time purchase. It unlocks the supporter looks, all the wallpapers made for Reach, and hiding apps. Reach's settings list everything it unlocks. Everything else in Reach works without it.
 
 - **Google Play handles it.** The purchase is made, charged and, where it applies, refunded through Google Play. The price is shown in Google Play before you buy. Google Play's terms and refund policies apply to it.
-- **It belongs to your Google account.** Reach unlocks the supporter looks on any device where you use Reach with the same Google account.
-- **Refunds.** If the purchase is refunded or reversed, the supporter looks lock again.
-- **The looks may change.** Like the rest of Reach, the supporter looks may change, be added or be removed over time.
+- **It belongs to your Google account.** Reach unlocks these extras on any device where you use Reach with the same Google account.
+- **Refunds.** If the purchase is refunded or reversed, the extras lock again, and any apps you've hidden show again.
+- **The extras may change.** Like the rest of Reach, they may change, be added or be removed over time.
 
 ## Your license
 
@@ -48,7 +48,8 @@ Some things you do in Reach act on your device:
 
 - **Deleting an app** from Reach opens Android's uninstall screen. If you confirm, Android removes the app and its data. This can't be undone by Reach.
 - **Deleting a folder** puts its apps back in your app layout. It doesn't uninstall them.
-- **Reset settings** puts Reach's settings back to their defaults. Your layout, folders, pinned apps and widgets stay as they are.
+- **Hiding an app** takes it off your home screen. The app stays installed, search still finds it, and it isn't locked or protected in any way. You can show it again in Reach's settings.
+- **Reset settings** puts Reach's settings back to their defaults. Your layout, folders, pinned apps, hidden apps and widgets stay as they are.
 
 You are responsible for the actions you choose to take.
 
@@ -62,7 +63,7 @@ On some phones, Reach uses Android system features that aren't part of Android's
 
 Your layout and settings stay on your device. See the [privacy policy](PRIVACY.md) for how Reach handles your information.
 
-If Android backup is on, Android may back up your Reach settings and layout. We don't run that backup and can't restore it for you. Widgets and your wallpaper photo are not included in it. Backup files you save yourself hold your widgets' places but not the photo. We are not responsible for lost layouts, settings, widgets or wallpaper photos.
+If Android backup is on, Android may back up your Reach settings and layout. We don't run that backup and can't restore it for you. Widgets, hidden apps and your wallpaper photo are not included in it. Backup files you save yourself hold your widgets' places but not the photo. We are not responsible for lost layouts, settings, widgets or wallpaper photos.
 
 ## No warranty
 

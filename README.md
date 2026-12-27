@@ -9,12 +9,12 @@
 
 <p align="center">
   <img src="assets/buttons/android.svg" alt="Android 9+" height="28">
-  <img src="assets/buttons/status.svg" alt="Status: closed beta" height="28">
+  <img src="assets/buttons/status.svg" alt="Status: open for pre-registration" height="28">
   <img src="assets/buttons/trackers.svg" alt="Ads and trackers: none" height="28">
 </p>
 
 <p align="center">
-  <a href="#join-the-beta"><img src="assets/buttons/become-a-tester.svg" alt="Become a tester" height="52"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.reachlauncher"><img src="assets/buttons/pre-register.svg" alt="Pre-register on Google Play" height="52"></a>
 </p>
 
 <!-- VIDEO: drag a short screen recording (.mp4, under 10 MB) into this README in GitHub's web editor,
@@ -46,17 +46,11 @@ A few other things I cared about:
 
 I made Reach for myself first, but I think it turned into a good launcher for anyone who likes a pretty UI and one-handed features. That's why I'm putting it on Google Play: so other people can use it too.
 
-## Join the beta
+## Pre-register
 
-Currently Reach is on a 14-day closed test before it can be released. If you have an Android phone running Android 9 or later, you can help to reach ( :) ) public release:
+Reach is open for pre-registration on Google Play: [play.google.com/store/apps/details?id=com.reachlauncher](https://play.google.com/store/apps/details?id=com.reachlauncher)
 
-1. Join the testers group: [groups.google.com/g/reach-closed-test](https://groups.google.com/g/reach-closed-test/)
-2. Open [play.google.com/apps/testing/com.reachlauncher](https://play.google.com/apps/testing/com.reachlauncher) and tap **Become a tester**.
-3. Install Reach from Google Play and set it as your default home screen [play.google.com/store/apps/details?id=com.reachlauncher](https://play.google.com/store/apps/details?id=com.reachlauncher)
-
-It helps most if you keep Reach as your home screen for the whole 14 days.
-
-I'd like to hear what breaks, what bugs you and what you miss from your old launcher: launcher.reach@gmail.com. If you send feedback, I'll reply with a promocode for unlocking the supporter status.
+Pre-register there, and Google Play will tell you when it's out. It works on phones running Android 9 or later.
 
 ## Screenshots
 
@@ -77,21 +71,22 @@ I'd like to hear what breaks, what bugs you and what you miss from your old laun
 ## Features
 
 - Two app layouts: a paged grid or a scrolling grid
-- Three sheets of widgets above your apps, with pill-shaped short widgets and widget settings (touch and hold, then Configure)
-- Nested folders that you can resize and color
+- As many sheets of widgets as you like above your apps, with pill-shaped short widgets and widget settings (touch and hold, then Configure)
+- Nested folders that you can resize and color, with color suggestions from your icons and wallpaper
 - A pinned bar for the apps and folders you use most
 - App search, which shows your recent apps before you type and ignores accents
 - App shortcuts when you long-press an app
 - Notification dots, off by default, and a swipe down on the home screen for the notification panel
-- Three looks: Blur, Tint and Glass
+- Three looks: Blur, Tint and Glass, with optional blur behind see-through widgets
 - A photo of your own as Reach's wallpaper, which shifts a little as you tilt the phone (Android 12 or later; the tilt on Android 13 or later)
+- Two wallpapers made for Reach (Android 12 or later)
 - Light and dark themes, system dynamic colors, and settings for opacity, outlines and folder shape
 - Essentials mode, with no blur or animations
 - Work profile apps alongside your own
 - Backup and restore of your layout, folders, widgets and settings to a file
 - 13 languages: pick one in Settings, or let Reach follow your phone
 
-Everything above is free. Support Reach is an optional one-time purchase that helps me keep working on it, and it unlocks a few extra looks: a third app layout that lists your apps by name, the gradient, Strong and Accent outlines, outline thickness and circle folders.
+Everything above is free. Support Reach is an optional one-time purchase that helps me keep working on it, and it unlocks a few extras: a third app layout that lists your apps by name, the gradient, Strong and Accent outlines, outline thickness, circle folders, four more wallpapers made for Reach, and hiding apps from your home screen (search still finds them).
 
 ## Privacy
 
@@ -99,6 +94,6 @@ Reach has no ads or analytics, and its own code never goes online. It has the in
 
 ---
 
-[Privacy policy](PRIVACY.md) · [Terms of service](TERMS.md) · [Open-source notices](NOTICES.md) · launcher.reach@gmail.com
+[Reach on Google Play](https://play.google.com/store/apps/details?id=com.reachlauncher) · [Privacy policy](PRIVACY.md) · [Terms of service](TERMS.md) · [Open-source notices](NOTICES.md) · launcher.reach@gmail.com
 
 Reach's source code is private. This repository only holds its public information.

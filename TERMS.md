@@ -1,6 +1,6 @@
 # Reach Terms of Service
 
-**Last updated:** December 26, 2026
+**Last updated:** December 28, 2026
 
 These terms apply to your use of Reach, an Android home screen app developed by Dmytro Teplov ("we", "us"). By installing or using Reach, you agree to them. If you don't agree, please don't use Reach.
 
@@ -63,7 +63,7 @@ On some phones, Reach uses Android system features that aren't part of Android's
 
 Your layout and settings stay on your device. See the [privacy policy](PRIVACY.md) for how Reach handles your information.
 
-If Android backup is on, Android may back up your Reach settings and layout. We don't run that backup and can't restore it for you. Widgets, hidden apps and your wallpaper photo are not included in it. Backup files you save yourself hold your widgets' places but not the photo. We are not responsible for lost layouts, settings, widgets or wallpaper photos.
+Reach isn't included in Android's backup to your Google account. If you copy directly from your old phone to a new one, Android may bring your Reach settings, layout, pinned apps and hidden apps along, but not your widgets or wallpaper photo. We don't run that copy and can't restore it for you. Backup files you save yourself hold your widgets' places but not the photo. We are not responsible for lost layouts, settings, widgets or wallpaper photos.
 
 ## No warranty
 
